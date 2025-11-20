@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Infiorata di Partanna 2026</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root{
+            --blu: #0E2A55;
+            --rosa: #F01159;
+            --beige: #82CDE5;
+            --giallo: #DFF8FE;
+        }
+
+        body { margin: 0; font-family: 'Libre Baskerville', serif; background-color: var(--beige); line-height: 1.8; }
+        header img { width: 100%; height: auto; display: block; }
+
+        .evento-annuncio { background-color: rgba(255, 255, 255, 0.95); padding: 18px 30px; border-radius: 12px; text-align: center; font-weight: bold; font-size: 24px; color: var(--rosa); border: 3px solid var(--rosa); box-shadow: 0 0 10px rgba(0, 0, 0, 0.25); width: fit-content; margin: 20px auto; }
+
+        .locandina { text-align: center; margin-top: 20px; }
+        .locandina img { width: 80%; max-width: 800px; height: auto; border-radius: 12px; box-shadow: 0 0 15px rgba(0,0,0,0.25); }
+
+        nav { background-color: var(--rosa); padding: 15px; margin-bottom: 20px; position: relative; }
+        .dropdown { position: relative; display: inline-block; }
+        .dropbtn { background-color: var(--rosa); color: white; padding: 12px 20px; font-size: 16px; border: none; cursor: pointer; font-weight: bold; display: flex; align-items: center; gap: 10px; }
+
+        .hamburger {
+            width: 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .hamburger span {
+            display: block;
+            height: 3px;
+            background: white;
+            border-radius: 2px;
+        }
+
+        .dropdown-content { display: none; position: absolute; background-color: var(--beige); min-width: 160px; box-shadow: 0px 8px 16px rgba(0,0,0,0.2); z-index: 1; }
+        .dropdown-content a { color: var(--blu); padding: 12px 16px; text-decoration: none; display: block; }
+        .dropdown-content a:hover { background-color: var(--giallo); }
+        .dropdown:hover .dropdown-content { display: block; }
+
+        .box { background: white; margin: 30px auto; padding: 25px; border-radius: 10px; width: 80%; box-shadow: 0 0 15px rgba(0,0,0,0.1); }
+        h1,h2,h3 { font-weight: 700; }
+        h2 { color: var(--blu); }
+        p { font-weight: 400; margin-bottom: 15px; font-size: 18px; }
+        p span { color: var(--rosa); font-weight: bold; }
+
+        .exhibit { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; padding: 10px; }
+        .exhibit img { width: 100%; height: 220px; object-fit: cover; border-radius: 12px; border: 4px solid var(--giallo); }
+
+        .newsletter { margin-top: 20px; text-align: center; }
+        .newsletter input[type=email] { padding: 8px; width: 250px; border-radius: 5px; border: 1px solid #ccc; }
+        .newsletter button { padding: 8px 16px; margin-left: 10px; border: none; border-radius: 5px; background-color: var(--rosa); color: white; font-weight: bold; cursor: pointer; }
+        .newsletter button:hover { background-color: var(--blu); }
+
+        .social { text-align: center; margin-top: 20px; }
+        .social a { margin: 0 15px; font-size: 24px; text-decoration: none; color: var(--blu); }
+        .social a:hover { color: var(--rosa); }
+
+        footer { background-color: var(--blu); color: white; text-align: center; padding: 20px; margin-top: 40px; }
+
+        @media screen and (max-width: 768px) {
+            .evento-annuncio { font-size: 18px; padding: 10px 15px; }
+            .exhibit img { height: auto; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="img/rettangolo.png" alt="Header Infiorata">
+</header>
+
+<div class="evento-annuncio">IL PROSSIMO APPUNTAMENTO <strong>5-6-7 GIUGNO 2026</strong></div>
+
+<div class="locandina">
+    <img src="img/evento.png" alt="Locandina Infiorata 2026">
+</div>
+
+<nav>
+    <div class="dropdown">
+        <button class="dropbtn">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            MENU
+        </button>
+        <div class="dropdown-content">
+            <a href="#storia">Storia</a>
+            <a href="#programma">Programma</a>
+            <a href="#esposizione">Esposizione Fotografica</a>
+            <a href="#particolarita">Particolarità</a>
+            <a href="#contatti">Contatti</a>
+        </div>
+    </div>
+</nav>
+
+<section id="storia" class="box">
+    <h2>La Storia dell'Infiorata di Partanna</h2>
+    <p>
+        Nel <span>2023</span> nasce a Partanna la prima Infiorata in onore del <span>Corpus Domini</span>, frutto della fede e dello spirito di collaborazione tra le associazioni cittadine. Da allora, ogni anno l'evento si rinnova nella centrale <span>via Regina Elena</span>, trasformandola in un <span>tappeto floreale</span> di circa 500 m³, composto da una ventina di quadri artistici.
+    </p>
+    <p>
+        L'Infiorata viene realizzata la sera del <span>venerdì</span> precedente la Solennità del Corpus Domini ed è visitabile per l'intero weekend, <span>sabato e domenica</span>, diventando un'occasione di incontro, arte e spiritualità. Durante il fine settimana, la manifestazione si arricchisce di esibizioni itineranti di <span>musici, tamburi, sbandieratori e danzatori</span>, che animano le vie del centro storico.
+    </p>
+    <p>
+        Il culmine dell'evento si raggiunge la <span>domenica sera</span> con la <span>Solenne Processione Eucaristica</span>, durante la quale il Santissimo Sacramento attraversa le vie principali della città, passando sui quadri infiorati, in un momento di profonda devozione e bellezza.
+    </p>
+</section>
+
+<section id="programma" class="box">
+    <h2>Programma 2026</h2>
+    <ul>
+        <li>Preparazione dei petali</li>
+        <li>Allestimento dei quadri floreali</li>
+        <li>Processione</li>
+        <li>Eventi culturali e musica dal vivo</li>
+    </ul>
+</section>
+
+<section id="particolarita" class="box">
+    <h2>Particolarità</h2>
+    <p>
+        Ogni anno, l'Infiorata di Partanna racconta una storia diversa attraverso i suoi quadri floreali, seguendo temi che cambiano ad ogni edizione. L'intera comunità partecipa con entusiasmo: le associazioni cittadine collaborano alla realizzazione dei tappeti, lavorando dalla sera del venerdì fino all'alba del sabato.
+    </p>
+    <p>
+        Durante la manifestazione, il centro storico si anima con mostre, installazioni artistiche e visite guidate che valorizzano il patrimonio culturale di Partanna. Nonostante la sua giovane età, l'Infiorata di Partanna si è rapidamente affermata <span>come la più grande e affascinante della Sicilia Occidentale</span>, conquistando il cuore di visitatori e partecipanti grazie alla sua bellezza, alla sua organizzazione e al profondo valore comunitario e spirituale.
+    </p>
+</section>
+
+<section id="esposizione" class="box">
+    <h2>Esposizione Fotografica</h2>
+    <div class="exhibit">
+<img src="img/foto1 (2).jpg" alt="Infiorata foto2">
+<img src="img/foto3.jpg" alt="Infiorata foto3">
+<img src="img/foto4.jpg" alt="Infiorata foto4">
+<img src="img/foto5.jpg" alt="Infiorata foto5">
+<img src="img/foto6.jpg" alt="Infiorata foto6">
+<img src="img/foto7.jpg" alt="Infiorata foto7">
+<img src="img/foto8.jpg" alt="Infiorata foto8">
+<img src="img/foto9.jpg" alt="Infiorata foto9">
+<img src="img/foto10.jpg" alt="Infiorata foto10">
+    </div>
+</section>
+
+<section id="contatti" class="box">
+ <h2>
+        <img src="img/contatti.png" alt="Contatti" style="width:30px; vertical-align: middle; margin-right: 10px;">
+        Contatti
+    </h2>
+     <img src="img/mail.png" alt="Email" style="width:20px; vertical-align: middle; margin-right: 5px;">
+    <strong>Email:</strong> infioratadipartanna@gmail.com <br> 
+        <img src="img/telefono.png" alt="Telefono" style="width:20px; vertical-align: middle; margin-right: 5px;">
+        <strong>Telefono:</strong> +39 327 748 5879</p>
+
+    <div class="newsletter">
+        <p>Iscriviti alla newsletter:</p>
+        <input type="email" placeholder="La tua email">
+        <button>Iscriviti</button>
+    </div>
+
+  <div class="social-wrapper" style="text-align: center; margin-top: 20px;">
+
+    <div class="social" style="display: flex; justify-content: center; align-items: center; gap: 40px; flex-wrap: wrap;">
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/infiorata_di_partanna/" target="_blank" style="text-align:center;">
+            <img src="img/instagram.png" alt="Instagram" style="width:60px; height:60px;">
+            <div style="margin-top: 5px; color: var(--blu); font-weight: bold;">Instagram</div>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/p/Infiorata-di-Partanna-61554866747481/" target="_blank" style="text-align:center;">
+            <img src="img/facebook.png" alt="Facebook" style="width:60px; height:60px;">
+            <div style="margin-top: 5px; color: var(--blu); font-weight: bold;">Facebook</div>
+        </a>
+
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@infioratadipartanna?_r=1&_t=ZN-91XFlbOQDUx" target="_blank" style="text-align:center;">
+            <img src="img/tiktok.png" alt="TikTok" style="width:60px; height:60px;">
+            <div style="margin-top: 5px; color: var(--blu); font-weight: bold;">TikTok</div>
+        </a>
+
+        <!-- YouTube -->
+        <a href="https://youtube.com/@infioratadipartanna?si=xAM7D_ZNyPX8yrCt" target="_blank" style="text-align:center;">
+            <img src="img/youtube.png" alt="YouTube" style="width:60px; height:60px;">
+            <div style="margin-top: 5px; color: var(--blu); font-weight: bold;">YouTube</div>
+        </a>
+    </div>
+
+    <!-- Scritta esplicativa sotto i social -->
+    <div style="margin-top: 15px; color: var(--blu); font-weight: bold; font-size: 16px;">
+        <img src="img/clic.png" alt="clic" style="width:24px; vertical-align: middle; margin-right: 5px;">
+        Clicca sui loghi per visitare i nostri profili social
+    </div>
+
+</div>
+
+</div>
+    </div>
+</section>
+
+<footer>© 2026 Infiorata di Partanna — Tutti i diritti riservati</footer>
+<!-- POPUP NEWSLETTER -->
+<div id="newsletterPopup" class="popup">
+    <div class="popup-content">
+        <span class="close" onclick="closePopup()">&times;</span>
+        <h2>Iscriviti alla Newsletter</h2>
+        <p>Rimani aggiornato sulle novità dell’Infiorata di Partanna!</p>
+
+        <form id="newsletterForm" action="salva_email.php" method="POST">
+            <input type="email" name="email" placeholder="Inserisci la tua email" required>
+            <button type="submit">ISCRIVITI</button>
+        </form>
+
+        <p id="popupMessage" style="margin-top:10px; font-weight:bold;"></p>
+    </div>
+</div>
+
+<style>
+.popup {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.65);
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+.popup-content {
+    background: white;
+    padding: 25px;
+    width: 350px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    position: relative;
+}
+.popup-content input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid #444;
+    border-radius: 6px;
+}
+.popup-content button {
+    background: #dd3333;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.popup-content button:hover {
+    background: #ad0f0f;
+}
+.close {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    font-size: 28px;
+    cursor: pointer;
+}
+</style>
+
+<script>
+window.onload = function() {
+    setTimeout(() => {
+        document.getElementById('newsletterPopup').style.display = 'flex';
+    }, 2000);
+};
+
+function closePopup() {
+    document.getElementById('newsletterPopup').style.display = 'none';
+}
+
+// Messaggio di conferma (form submit)
+document.getElementById("newsletterForm").addEventListener("submit", function(e){
+    document.getElementById("popupMessage").textContent =
+        "Grazie! Ti sei iscritto correttamente.";
+});
+</script>
+
+
+</body>
+</html>
